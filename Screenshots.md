@@ -1,1 +1,3 @@
-Welcome to the tenex wiki!
+## Spawn
+
+![Spawn page](screenshots/spawn.png) 
